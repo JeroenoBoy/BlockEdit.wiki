@@ -13,7 +13,7 @@ Usage: set {_r} to BE_Fill([stone,wool], player's location, player's target bloc
 Id contents:
 * Start:
 * * finished; this is to indicate if its finished or not, starts false
-* * type; This is to see the type, in this case its "Fill"
+* * type; This is to see the type, in this case its "fill"
 * * totalBlocks; total amount of blocks
 * During process:
 * * blocks; the amount of processed blocks
@@ -29,11 +29,11 @@ Usage: set {_r} to BE_Fill([stone, red_wool], diamond_block, player's location, 
 Id contents:
 * Start:
 * * finished; this is to indicate if its finished or not, starts false
-* * type; This is to see the type, in this case its "Fill"
+* * type; This is to see the type, in this case its "replace"
 * * totalBlocks; total amount of blocks
 * During process:
 * * blocks; the amount of processed blocks
 * * time; the current duration of the process
 * End:
-* * blocks; total blocks, again
+* * blocks; total changed blocks
 * * the total time elapsed
