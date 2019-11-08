@@ -8,7 +8,7 @@ If you have another with the same id, they will interfear
 
 ## API
 ### Fill:
-`Syntax: BE_Fill(blocks, location 1, location 2, id)
+```Syntax: BE_Fill(blocks, location 1, location 2, id)
 Usage: set {_r} to BE_Fill([stone,wool], player's location, player's target block, "Example01")
 
 Id contents:
@@ -22,7 +22,7 @@ Id contents:
 * End:
 * * blocks; total blocks, again
 * * the total time elapsed
-`
+```
 
 ### Replace:
 Syntax: BE_Replace(input, replace, location 1, location 2, id)
