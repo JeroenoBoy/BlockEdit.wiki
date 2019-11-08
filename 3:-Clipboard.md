@@ -30,7 +30,7 @@ Id contents:
 ### Paste:
 ```
 Syntax: BE_Paste(schematic, center location, id)
-Usage: set {_r} to BE_Copy("Players::%player's uuid%", player's location, player's target block, "Example01")
+Usage: set {_r} to BE_Paste("Players::%player's uuid%", player's location, player's target block, "Example01")
 Id contents:
   Start:
     finished; this is to indicate if its finished or not, starts false
@@ -42,4 +42,12 @@ Id contents:
   End:
     blocks; total blocks, again
     the total time elapsed
+```
+
+### Delete Schematic:
+```
+Syntax: BE_deleteSchematic(schematic)
+Usage: set {_r} to BE_deleteSchematic("schematic::Tower")
+Id contents:
+  none
 ```
